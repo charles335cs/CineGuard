@@ -10,7 +10,7 @@
 </p>
 
 > [!IMPORTANT]
-> **Explore [CineGuard++][extended], the extended version of our work!**
+> **Explore [CineGuard++](https://github.com/charles335cs/CineGuard-v2), the extended version of our work!**
 >
 > The original **CineGuard** is now integrated into **CineGuard++**.
 
